@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | My Purple World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">Kate's Profile</div>
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="profile.html" class="active">Profile</a>
+            <a href="activities.html">Activities</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="about">
+            <p class="eyebrow">GET TO KNOW ME</p>
+            <h2>About Me</h2>
+            <p>
+                Hello! My name is Kate. I enjoy learning new things,
+                exploring my interests, and improving my skills.
+            </p>
+        </section>
+
+        <section class="profile-section">
+            <p class="eyebrow">A LITTLE INTRODUCTION</p>
+            <h2>My Introduction Video</h2>
+            <video controls>
+                <source src="Vid1.mp4" type="video/mp4">
+                Your browser does not support the video element.
+            </video>
+        </section>
+
+        <section class="favorite-songs">
+            <p class="eyebrow">MY MUSIC CORNER</p>
+            <h2>My Favorite Songs</h2>
+            <p class="songs-subtitle">A little collection of songs I love ♡</p>
+
+            <div class="song-carousel-wrapper">
+                <button class="carousel-btn" onclick="moveSongs(-1)">&#10094;</button>
+
+                <div class="song-carousel" id="songCarousel">
+
+                    <div class="song-card">
+                        <img src="photo1.jpg" alt="Album Cover 1">
+                        <h3>Paradise</h3>
+                        <p>Chase Atlantic</p>
+                        <audio controls>
+                            <source src="Paradise.mp3" type="audio/mpeg">
+                        </audio>
+                    </div>
+
+                    <div class="song-card">
+                        <img src="photo2.jpg" alt="Album Cover 2">
+                        <h3>Die For Me</h3>
+                        <p>Chase Atlantic</p>
+                        <audio controls>
+                            <source src="dfm.mp3" type="audio/mpeg">
+                        </audio>
+                    </div>
+
+                    <div class="song-card">
+                        <img src="photo1.jpg" alt="Album Cover 3">
+                        <h3>Slow Down</h3>
+                        <p>Chase Atlantic</p>
+                        <audio controls>
+                            <source src="sd.mp3" type="audio/mpeg">
+                        </audio>
+                    </div>
+
+                    <div class="song-card">
+                        <img src="photo2.jpg" alt="Album Cover 4">
+                        <h3>Roxanne</h3>
+                        <p>Chase Atlantic</p>
+                        <audio controls>
+                            <source src="r.mp3" type="audio/mpeg">
+                        </audio>
+                    </div>
+
+                    <div class="song-card">
+                        <img src="photo3.jpg" alt="Album Cover 5">
+                        <h3>There Is a Light That Never Goes Out</h3>
+                        <p>The Smiths</p>
+                        <audio controls>
+                            <source src="song5.mp3" type="audio/mpeg">
+                        </audio>
+                    </div>
+
+                </div>
+
+                <button class="carousel-btn" onclick="moveSongs(1)">&#10095;</button>
+            </div>
+        </section>
+
+        <section class="skills">
+            <p class="eyebrow">MY MEMORIES</p>
+            <h2>My Photo Album</h2>
+
+            <div class="photo-album">
+                <img src="pc1.JPG" alt="Photo 1">
+                <img src="pc2.JPG" alt="Photo 2">
+                <img src="pc3.JPG" alt="Photo 3">
+                <img src="pc4.JPG" alt="Photo 4">
+                <img src="pc5.JPG" alt="Photo 5">
+                <img src="pc6.JPG" alt="Photo 6">
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function moveSongs(direction) {
+            const carousel = document.getElementById("songCarousel");
+            carousel.scrollBy({
+                left: direction * 255,
+                behavior: "smooth"
+            });
+        }
+    </script>
+
+</body>
+</html>
