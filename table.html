@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table And Forms</title>
+    <link rel="stylesheet" href="table.css">
+</head>
+
+<body>
+    <main>
+          <section id="register">
+            <h2>Registration Form</h2>
+
+            <form class="card" action="#" method="get">
+
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" name="fullname"
+                       placeholder="Enter your full name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password"
+                       placeholder="Create a password" required>
+
+                <label for="age">Age</label>
+                <input type="number" id="age" name="age"
+                       min="1" placeholder="Enter your age" required>
+
+                <label for="gender">Gender</label>
+                <select id="gender" name="gender" required>
+                    <option value="" disabled selected>Select gender</option>
+                    <option>Female</option>
+                    <option>Male</option>
+                    <option>Prefer not to say</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="country">Country</label>
+                <select id="country" name="country" required>
+                    <option value="" disabled selected>Select country</option>
+                    <option>Philippines</option>
+                    <option>United States</option>
+                    <option>Japan</option>
+                    <option>South Korea</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="message">Message or Comment</label>
+                <textarea id="message" name="message" rows="5"
+                          placeholder="Write your message here..."></textarea>
+
+                <button class="submit-btn" type="submit">Submit</button>
+                <button class="reset-btn" type="reset">Reset</button>
+
+                <p><small>Practice form only. Do not enter real passwords or private information.</small></p>
+            </form>
+        </section>
+        
+        <section id="schedule">
+            <h2>My Weekly Schedule (Tables)</h2>
+
+            <div class="card table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Monday</th>
+                            <th>Tuesday</th>
+                            <th>Wednesday</th>
+                            <th>Thursday</th>
+                            <th>Friday</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>8:00–9:00 AM</td>
+                            <td>Review</td>
+                            <td>Class prep</td>
+                            <td>Review</td>
+                            <td>Class prep</td>
+                            <td>Reading</td>
+                        </tr>
+
+                        <tr>
+                            <td>9:00 AM–12:00 PM</td>
+                            <td>Classes</td>
+                            <td>Classes</td>
+                            <td>Classes</td>
+                            <td>Classes</td>
+                            <td>Classes</td>
+                        </tr>
+
+                        <tr>
+                            <td>12:00–1:00 PM</td>
+                            <td>Lunch</td>
+                            <td>Lunch</td>
+                            <td>Lunch</td>
+                            <td>Lunch</td>
+                            <td>Lunch</td>
+                        </tr>
+
+                        <tr>
+                            <td>1:00–5:00 PM</td>
+                            <td>Classes</td>
+                            <td>Classes</td>
+                            <td>Classes</td>
+                            <td>Classes</td>
+                            <td>Activities</td>
+                        </tr>
+
+                        <tr>
+                            <td>5:00–6:00 PM</td>
+                            <td>Rest</td>
+                            <td>Walk</td>
+                            <td>Rest</td>
+                            <td>Walk</td>
+                            <td>Free time</td>
+                        </tr>
+
+                        <tr>
+                            <td>6:00–8:00 PM</td>
+                            <td>Dinner & review</td>
+                            <td>Dinner & review</td>
+                            <td>Dinner & review</td>
+                            <td>Dinner & review</td>
+                            <td>Family time</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
