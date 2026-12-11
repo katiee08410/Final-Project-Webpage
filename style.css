@@ -321,19 +321,6 @@ video {
     margin: 0 auto;
 }
 
-.activity-card:nth-child(5) {
-    grid-column: 2;
-}
-
-.activity-card:nth-child(6) {
-    grid-column: 3;
-}
-
-.activity-card:nth-child(7) {
-    grid-column: 4;
-}
-
-
 .activity-card {
     background: white;
     padding: 30px 20px;
