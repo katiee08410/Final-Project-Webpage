@@ -315,11 +315,24 @@ video {
 
 .activities-container {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 25px;
-    max-width: 850px;
+    max-width: 1200px;
     margin: 0 auto;
 }
+
+.activity-card:nth-child(5) {
+    grid-column: 2;
+}
+
+.activity-card:nth-child(6) {
+    grid-column: 3;
+}
+
+.activity-card:nth-child(7) {
+    grid-column: 4;
+}
+
 
 .activity-card {
     background: white;
@@ -450,3 +463,14 @@ video {
         max-width: 280px;
     }
 }
+
+@media (max-width: 768px) {
+    .activities-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .activity-card:nth-child(n) {
+        grid-column: auto;
+    }
+}
+
